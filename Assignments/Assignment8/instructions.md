@@ -155,9 +155,3 @@ When this happens, open `Main.java`, find the test with the same name, draw its 
 ## Grading
 
 Your code must pass all the tests in `Main.java`. Keep in mind, however, that passing the tests does not guarantee that your code is correct or efficient: your work is graded on test results, correctness, and efficiency.
-
-Your code must also follow these rules:
-
-- **One `return` statement per method**, at the end of the method.
-- **No `break`** statements: control your loops with their condition.
-- **No magic values**: use named constants (`private static final`) for values that have a meaning, such as the constant `CONNECTED` provided in `ProblemSolutions.java`.
